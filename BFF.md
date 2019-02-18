@@ -10,6 +10,7 @@
 * Mock data
 * Accelerated front-end rendering
 * Conducive to SEO
+* Log、Cache、Security, etc
 ### Corresponding disadvantages
 * Code duplication
 * Enlarge Workload(include development,debug,deploy)
