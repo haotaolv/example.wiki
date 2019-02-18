@@ -4,8 +4,8 @@
 ### Architecture
 ![](http://thyrsi.com/t6/671/1550464080x2890174213.png)
 ### Scenes
-* Multiple terminals（avoid modify single/common api）
-* Aggregated API（one action need request multiple api）
+* Multiple terminals（Adaptation，avoid modify single/common api）
+* Aggregated API（performance，one action need request multiple api）
 ### Ohter Advantages
 * Mock data
 * Accelerated front-end rendering
