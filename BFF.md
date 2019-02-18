@@ -1,4 +1,14 @@
 ### Overview
 * BFF full name is Backends For Frontends(Backend that services frontend)
+* Front-end developers are responsible for development（Division of duties）
 ### Architecture
 ![](http://thyrsi.com/t6/671/1550464080x2890174213.png)
+### Scenes
+* Multiple terminals（avoid modify single/common api）
+* Aggregated API（one action need request multiple api）
+### Ohter Advantages
+* Accelerated front-end rendering
+* Conducive to SEO
+### Corresponding disadvantages
+* Code duplication
+* Enlarge Workload
