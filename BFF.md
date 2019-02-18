@@ -12,3 +12,5 @@
 ### Corresponding disadvantages
 * Code duplication
 * Enlarge Workload
+### Question
+* Is there an opportunity to introduce BFF in our business scenario ?
