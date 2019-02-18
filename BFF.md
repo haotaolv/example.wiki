@@ -7,6 +7,7 @@
 * Multiple terminals（avoid modify single/common api）
 * Aggregated API（one action need request multiple api）
 ### Ohter Advantages
+* Mock data
 * Accelerated front-end rendering
 * Conducive to SEO
 ### Corresponding disadvantages
