@@ -12,7 +12,7 @@
 * Conducive to SEO
 * Log、Cache、Security, etc
 ### Corresponding disadvantages
-* Code duplication
+* Architecture becomes complex
 * Enlarge Workload(include development,debug,deploy)
 ### Question
 * Is there an opportunity to introduce BFF in our business scenario ?
