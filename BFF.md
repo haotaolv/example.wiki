@@ -11,6 +11,6 @@
 * Conducive to SEO
 ### Corresponding disadvantages
 * Code duplication
-* Enlarge Workload
+* Enlarge Workload(include debug)
 ### Question
 * Is there an opportunity to introduce BFF in our business scenario ?
